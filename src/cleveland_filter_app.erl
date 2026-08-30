@@ -21,8 +21,8 @@ stop(_State) ->
     ok.
 
 start_pop_and_http() ->
-    PopPort   = application:get_env(cleveland_filter, pop_port,   9554),
-    QueryPort = application:get_env(cleveland_filter, query_port, 9555),
+    PopPort   = application:get_env(cleveland_filter, pop_port,   9560),
+    QueryPort = application:get_env(cleveland_filter, query_port, 9561),
     Seeds     = application:get_env(cleveland_filter, pop_seeds,  []),
     Vec = em_filter_vec:from_capabilities(base_capabilities()),
     catch em_pop_sup:stop_node(cleveland_filter),
